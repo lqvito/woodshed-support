@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Woodshed — standalone mark</title>
+  <desc id="desc">A warm amber guitar pick with a transparent geometric W cutout. Background is transparent.</desc>
+  <path fill="#E8B779" fill-rule="evenodd" d="M512 188 C399 188 272 211 249 300 C220 413 316 613 443 757 C468 785 491 808 512 808 C533 808 556 785 581 757 C708 613 804 413 775 300 C752 211 625 188 512 188 Z M306 339 L374 339 L423 516 L478 379 Q482 369 493 369 L531 369 Q542 369 546 379 L601 516 L650 339 L718 339 L640 607 Q637 617 626 617 L588 617 Q579 617 575 608 L512 455 L449 608 Q445 617 436 617 L398 617 Q387 617 384 607 Z"/>
+</svg>
